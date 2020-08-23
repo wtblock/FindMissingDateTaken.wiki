@@ -39,6 +39,7 @@ The output is being redirected to a text file called **MissingDateTaken.txt**:
 
 ![Content of the MissingDateTaken.txt file.](http://www.wtblock.org/images/save/FindMissingDateTakenRedirected.jpg)
 
+***
 ## Conclusion
 While curating my family photographs, which as I mentioned above includes more than 30,000 photographs, the FindMissingDateTaken program was able to search them all in 23 seconds and generate a text file containing a list of images that needed to be mitigated. There are several similar utility application on my GitHub site that can assist in your own mitigation projects:
 
@@ -47,5 +48,6 @@ While curating my family photographs, which as I mentioned above includes more t
 * [ReadDateTaken](https://github.com/wtblock/ReadDateTaken)...will set the "Date Taken" by reading encoded date and time from the image filename.
 * [RenameByDate](https://github.com/wtblock/RenameByDate)...will rename image files based on the "Date Taken" and/or a given date parameter.
 
+***
 
 
